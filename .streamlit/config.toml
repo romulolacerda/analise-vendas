@@ -1,0 +1,7 @@
+[theme]
+# Cores do tema (claro, moderno)
+primaryColor = "#4F46E5"        # Indigo 600
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"  # Slate-50
+textColor = "#0F172A"           # Slate-900
+font = "sans serif"

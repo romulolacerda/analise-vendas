@@ -1,0 +1,24 @@
+# Python bytecode e caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambiente virtual (local)
+venv/
+.venv/
+
+# IDE/Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Arquivos de sistema (Windows/macOS)
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Streamlit (segredos locais)
+.streamlit/secrets.toml
+
+# Logs
+*.log

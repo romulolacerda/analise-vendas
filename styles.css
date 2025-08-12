@@ -1,0 +1,53 @@
+/* Estilos personalizados para um visual moderno */
+:root {
+  --primary: #4F46E5; /* Indigo 600 */
+  --bg: #ffffff;
+  --bg-soft: #F8FAFC; /* Slate-50 */
+  --text: #0F172A; /* Slate-900 */
+  --muted: #6B7280; /* Gray-500 */
+}
+
+/* Corpo e tipografia */
+html, body, [data-testid="stAppViewContainer"] {
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%) !important;
+  color: var(--text) !important;
+}
+
+/* Títulos */
+h1, h2, h3, h4 {
+  letter-spacing: 0.2px;
+}
+
+/* Cartões de métricas */
+[data-testid="stMetric"] {
+  background: white;
+  border: 1px solid #E5E7EB; /* Gray-200 */
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+/* Separador */
+hr {
+  border-color: #E5E7EB !important;
+}
+
+/* Expander */
+section[role="region"] {
+  border-radius: 10px !important;
+  border: 1px solid #E5E7EB !important;
+  background: white !important;
+}
+
+/* Botões e inputs */
+button[kind="primary"], .stButton>button {
+  background: var(--primary) !important;
+  color: white !important;
+  border: none !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+  background: #FFFFFF !important;
+  border-right: 1px solid #E5E7EB !important;
+}
